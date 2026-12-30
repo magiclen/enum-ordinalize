@@ -46,7 +46,7 @@ impl ToTokens for IntWrapper {
                 let counter = *counter;
 
                 if counter > 0 {
-                    tokens.extend(quote!(#expr +));
+                    tokens.extend(quote!((#expr) +));
                     tokens.append(Literal::usize_unsuffixed(counter));
                 } else {
                     tokens.extend(quote!(#expr));
